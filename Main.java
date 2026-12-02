@@ -11,7 +11,7 @@ public class Main {
         joshua.left(90);
         joshua.forward(80);
         joshua.right(90);
-        joshua.penColor("black");
+        joshua.penColor("purple");
         joshua.down();
         joshua.forward(30);
         joshua.right(90);
@@ -27,7 +27,7 @@ public class Main {
         joshua.right(90);
         joshua.forward(30);
         joshua.left(90);
-        joshua.penColor("blue");
+        joshua.penColor("purple");
         joshua.down();
         joshua.forward(200);
         joshua.right(90);
@@ -99,7 +99,7 @@ public class Main {
             if (hour % 3 == 0) {
                 joshua.penColor("red");
             } else {
-                joshua.penColor("purple");
+                joshua.penColor("black");
             }
             joshua.forward(30);
             joshua.down();
